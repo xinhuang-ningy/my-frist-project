@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "Bash": "allow",
+    "Read": "allow",
+    "Write": "allow",
+    "Edit": "allow",
+    "Glob": "allow",
+    "Grep": "allow",
+    "WebFetch": "allow",
+    "WebSearch": "allow"
+  }
+}
